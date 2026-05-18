@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Gallery</h1>
+
+    <!-- Menu -->
+    <div class="menu">
+      <button class="active" onclick="filterImages('all')">All</button>
+      <button onclick="filterImages('nature')">Nature</button>
+      <button onclick="filterImages('travel')">Travel</button>
+      <button onclick="filterImages('food')">Food</button>
+      <button onclick="filterImages('art')">Art</button>
+      <button onclick="filterImages('game')">Game</button>
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery">
+
+      <div class="image nature">
+        <img src="images/nature1.jpg" alt="">
+      </div>
+
+      <div class="image nature">
+        <img src="images/nature3.jpg" alt="">
+      </div>
+
+      <div class="image nature">
+        <img src="images/nature4.jpg" alt="">
+      </div>
+
+      <div class="image travel">
+        <img src="images/travel1.jpg" alt="">
+      </div>
+
+      <div class="image travel">
+        <img src="images/travel2.jpg" alt="">
+      </div>
+
+      <div class="image travel">
+        <img src="images/travel3.jpg" alt="">
+      </div>
+
+      <div class="image travel">
+        <img src="images/travel4.jpg" alt="">
+      </div>
+
+      <div class="image art">
+        <img src="images/art1.jpg" alt="">
+      </div>
+
+      <div class="image art">
+        <img src="images/art2.jpg" alt="">
+      </div>
+
+      <div class="image art">
+        <img src="images/art3.jpg" alt="">
+      </div>
+
+      <div class="image art">
+        <img src="images/art4.jpg" alt="">
+      </div>
+
+      <div class="image nature">
+        <img src="images/nature2.jpg" alt="">
+      </div>
+
+      <div class="image food">
+        <img src="images/food1.jpg" alt="">
+      </div>
+
+      <div class="image food">
+        <img src="images/food2.jpg" alt="">
+      </div>
+
+      <div class="image food">
+        <img src="images/food3.jpg" alt="">
+      </div>
+
+      <div class="image game">
+        <img src="images/game1.jpg" alt="">
+      </div>
+
+      <div class="image game">
+        <img src="images/game2.jpg" alt="">
+      </div>
+
+      <div class="image game">
+        <img src="images/game3.jpg" alt="">
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" id="lightbox-img">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
